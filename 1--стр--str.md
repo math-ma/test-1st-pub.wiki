@@ -1,6 +1,7 @@
 ## dfsdf
 cvc
 
+$\beta$
 cvx
 
 ---
